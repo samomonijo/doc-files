@@ -72,4 +72,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Read [AGENTS.md](AGENTS.md) first: every
 
 ## License
 
-[State the license, or "All rights reserved".]
+See [LICENSE.md](LICENSE.md) (rename it to `LICENSE`), or replace it with the license you choose.

@@ -18,4 +18,4 @@ doc-files is a public repository of starter documentation. There are no other co
 4. Add one line under `## [Unreleased]` in `documentation/CHANGELOG.md` only if the change affects projects that already copied the templates.
 5. Check that every relative link still resolves (for example with `grep -rn "](" documentation`).
 
-Files here are templates, not legal or compliance advice.
+By contributing you agree your change is released under the repository's MIT License. Files here are templates, not legal or compliance advice.
