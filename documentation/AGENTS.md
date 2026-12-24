@@ -57,7 +57,8 @@ Documentation is part of the change, not a follow-up. A task is **not done** unt
 | A table, column, constraint, index or access policy | `docs/DATABASE_SCHEMA.md` |
 | A server function, endpoint or webhook (add, remove, rename, change who may call it) | `docs/API_DOCUMENTATION.md` |
 | An authorization rule, upload rule, secret, or you fixed or found a security gap | `docs/SECURITY_GUIDELINES.md` |
-| Design tokens, shared UI patterns, accessibility rules | `docs/UI_UX_GUIDELINES.md` |
+| Shared UI patterns, accessibility rules | `docs/UI_UX_GUIDELINES.md` |
+| Colour, type, spacing, shape and motion tokens | `docs/DESIGN.md` |
 | Commands, env vars, setup or deploy steps | `README.md` and `.env.example` |
 | Process (how we check, branch, release) | `docs/DEVELOPMENT_WORKFLOW.md` |
 | How we test, or the test setup | `docs/TESTING.md` |

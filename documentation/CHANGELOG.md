@@ -6,6 +6,8 @@ All notable changes to this project are recorded here, newest first, for people 
 
 ### Added
 
+- `docs/DESIGN.md`: starter design system (colour, type, spacing, components, motion).
+
 ### Changed
 
 ### Fixed

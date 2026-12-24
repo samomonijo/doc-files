@@ -61,6 +61,7 @@ Each fact lives in one place. Start here:
 | Which function/endpoint does what, and who may call it | [docs/API_DOCUMENTATION.md](docs/API_DOCUMENTATION.md) |
 | Who may do what, and known security gaps | [docs/SECURITY_GUIDELINES.md](docs/SECURITY_GUIDELINES.md) |
 | Look and feel, accessibility, UI states | [docs/UI_UX_GUIDELINES.md](docs/UI_UX_GUIDELINES.md) |
+| Colour, type, spacing and motion tokens | [docs/DESIGN.md](docs/DESIGN.md) |
 | How to make, check, ship and release a change | [docs/DEVELOPMENT_WORKFLOW.md](docs/DEVELOPMENT_WORKFLOW.md) |
 | How we test, and what to do when a test fails | [docs/TESTING.md](docs/TESTING.md) |
 | Code rules and instructions for AI assistants | [AGENTS.md](AGENTS.md) |

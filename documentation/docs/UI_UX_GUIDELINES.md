@@ -22,7 +22,7 @@ How the interface should look, behave and stay accessible. What each screen does
 
 ## 3. Visual design
 
-- Name the design system or token source (for example `src/styles.css`) and the palette roles: primary, neutral surfaces, destructive.
+- Name the design system or token source (for example `src/styles.css`) and the palette roles: primary, neutral surfaces, destructive. The starter values for colour, type, spacing, shape and motion live in [DESIGN.md](DESIGN.md); copy that file and change the primary colour per app.
 - **Always use semantic tokens** in components, such as `bg-primary`, `text-muted-foreground`, `border-border`. Never raw colours or hex values. If a success or warning colour is needed, add a token.
 - Light and dark themes both come from the tokens, if both are shipped.
 - One font family, set globally. Add no other font without approval.

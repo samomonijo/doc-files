@@ -21,6 +21,7 @@ documentation/
     ├── API_DOCUMENTATION.md
     ├── SECURITY_GUIDELINES.md
     ├── UI_UX_GUIDELINES.md
+    ├── DESIGN.md
     ├── DEVELOPMENT_WORKFLOW.md
     └── TESTING.md
 ```
@@ -31,7 +32,7 @@ The repository root also has `LICENSE` and a short `CONTRIBUTING.md` for this re
 
 1. Copy the contents of `documentation/` to the root of your project (`README.md`, `AGENTS.md`, `CLAUDE.md`, `CHANGELOG.md`, `CONTRIBUTING.md` and `LICENSE.md` at the root, `docs/` beside them).
 2. Search for `[` placeholders and fill them in; delete sections that do not apply.
-3. **Delete docs your project does not need.** `DATABASE_SCHEMA.md`, `API_DOCUMENTATION.md` and `UI_UX_GUIDELINES.md` are optional (no database, no API or no UI means no doc). Remove their rows from the tables in `README.md` and `AGENTS.md` too. The core set is `README.md`, `AGENTS.md`, `CLAUDE.md`, `CHANGELOG.md`, `SECURITY_GUIDELINES.md`, `DEVELOPMENT_WORKFLOW.md` and `TESTING.md`.
+3. **Delete docs your project does not need.** `DATABASE_SCHEMA.md`, `API_DOCUMENTATION.md` and `UI_UX_GUIDELINES.md` and `DESIGN.md` are optional (no database, no API or no UI means no doc). Remove their rows from the tables in `README.md` and `AGENTS.md` too. The core set is `README.md`, `AGENTS.md`, `CLAUDE.md`, `CHANGELOG.md`, `SECURITY_GUIDELINES.md`, `DEVELOPMENT_WORKFLOW.md` and `TESTING.md`.
 4. Keep the rules that make it work: **one fact, one home**, **read the docs before the code**, and **every change updates the docs and the changelog**.
 
 ## Principles
